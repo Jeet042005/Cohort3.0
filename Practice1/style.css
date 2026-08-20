@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  padding: 1%;
+}
+
+div.parent {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(to right, #fbc50b 60%, #fae7b2 40%);
+  border-radius: 15px;
+  position: relative;
+  overflow: hidden;
+}
+
+.parent img.logo {
+  position: absolute;
+  height: 8%;
+  width: 8%;
+  top: 2%;
+  left: 2%;
+}
+
+i {
+  position: absolute;
+  right: 2%;
+  top: 2%;
+  font-size: 30px;
+}
+
+.parent .text {
+  height: 50%;
+  width: calc(70% - 30%);
+  position: absolute;
+  top: 20%;
+  left: 3%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.text h3 {
+  font-family: "Times New Roman", Times, serif;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 15px;
+  letter-spacing: 3px;
+}
+
+.text h4 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 10rem;
+  line-height: 0.7;
+}
+
+.text p {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.1rem;
+  font-weight: 100;
+  line-height: 1.4rem;
+}
+
+.m {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.m::before {
+  content: "";
+  width: 50px;
+  height: 2px;
+  background-color: black;
+}
+
+.parent img.ball {
+  position: absolute;
+  height: 200px;
+  width: 200px;
+  left: 2%;
+  bottom: -10%;
+}
+
+.pikachu {
+  position: absolute;
+  top: 15%;
+  left: 47%;
+}
+
+.menu {
+  height: 100px;
+  position: absolute;
+  top: 43%;
+  right: 2%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.menu .box {
+  height: 12px;
+  width: 12px;
+  border-radius: 50%;
+  background-color: #ecbb0a;
+}
+
+.box:nth-child(1) {
+  background-color: black;
+  height: 14px;
+  width: 14px;
+}
