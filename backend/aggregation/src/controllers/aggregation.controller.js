@@ -140,6 +140,7 @@ export async function limitTopPosts(req, res, next) {
           likesCount: 1,
           category: 1,
           createdAt: 1,
+          _id: -1,
         },
       },
     ];
